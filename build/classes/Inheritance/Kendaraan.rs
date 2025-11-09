@@ -1,0 +1,4 @@
+Inheritance.Kendaraan
+Inheritance.Vehicle
+Inheritance.Car
+Inheritance.Motorcycle

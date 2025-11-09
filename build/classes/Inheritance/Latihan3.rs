@@ -1,0 +1,5 @@
+Inheritance.Shape
+Inheritance.Triangle
+Inheritance.Latihan3
+Inheritance.Circle
+Inheritance.Rectangle

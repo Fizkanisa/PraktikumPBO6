@@ -1,0 +1,4 @@
+Inheritance.Latihan1
+Inheritance.Vehicle
+Inheritance.Car
+Inheritance.Motorcycle
